@@ -1,0 +1,10 @@
+python
+machine learning
+sql
+deep learning
+nlp
+tensorflow
+pandas
+scikit-learn
+git
+cloud

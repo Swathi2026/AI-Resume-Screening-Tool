@@ -1,0 +1,2 @@
+We are hiring a Python Developer with strong ML skills.
+Required skills: Python, SQL, Machine Learning, NLP, Git, Cloud.
